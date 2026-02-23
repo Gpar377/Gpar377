@@ -374,13 +374,13 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gpar377&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img width="49%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gpar377&theme=2077" alt="GitHub Stats" />
   <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gpar377&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gpar377&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&hide=jupyter%20notebook" alt="Top Languages" />
-  <img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gpar377&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img width="49%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gpar377&theme=2077" alt="Top Languages" />
+  <img width="49%" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gpar377&theme=2077" alt="Contribution Graph" />
 </div>
 
 ---
