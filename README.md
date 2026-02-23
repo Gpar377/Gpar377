@@ -72,19 +72,19 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 <div align="center">
 
-### 🎯 What I Do
+### What I Do
 
-🔭 Build **end-to-end AI applications** from ML models to production deployment  
-🌱 Develop **full-stack web & mobile apps** with modern frameworks  
-💡 Create **intelligent systems** that solve real-world problems  
-🏆 Active in **hackathons** and **open-source** communities  
-⚡ **37+ stars** across repositories | **Contributor** to AI/ML projects
+Build **end-to-end AI applications** from ML models to production deployment  
+Develop **full-stack web & mobile apps** with modern frameworks  
+Create **intelligent systems** that solve real-world problems  
+Active in **hackathons** and **open-source** communities  
+**37+ stars** across repositories | **Contributor** to AI/ML projects
 
 </div>
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 <div align="center">
 
@@ -151,11 +151,11 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 ---
 
-## 🌟 Featured Projects
+## Featured Projects
 
 <div align="center">
 
-### 🏆 Open Source Contributions
+### Open Source Contributions
 
 </div>
 
@@ -163,7 +163,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 <tr>
 <td width="50%" valign="top">
 
-### ⭐ CodeClarity
+### CodeClarity
 <div align="center">
 
 [![Stars](https://img.shields.io/github/stars/Sushma-1706/CodeClarity?style=social)](https://github.com/Sushma-1706/CodeClarity)
@@ -190,7 +190,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 </td>
 <td width="50%" valign="top">
 
-### 🔐 VaultX AI
+### VaultX AI
 <div align="center">
 
 [![Stars](https://img.shields.io/github/stars/ishashwatthakur/VaultX-AI-Driven-Password-Vault?style=social)](https://github.com/ishashwatthakur/VaultX-AI-Driven-Password-Vault)
@@ -220,7 +220,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 <div align="center">
 
-### 🤖 AI & Machine Learning Projects
+### AI & Machine Learning Projects
 
 </div>
 
@@ -228,7 +228,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 EEG Genomics AD Classification
+### EEG Genomics AD Classification
 <div align="center">
 
 **Alzheimer's Disease detection using EEG & Genomics**
@@ -253,30 +253,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 </tr>
 
 <tr>
-<td width="50%" valign="top">
 
-### 📁 File Organizer
-<div align="center">
-
-**Smart file management automation**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Automation](https://img.shields.io/badge/-Automation-339933?style=flat-square&logo=automateio&logoColor=white)
-![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=windowsterminal&logoColor=white)
-
-🔸 Automatic file sorting  
-🔸 Custom organization rules  
-🔸 Duplicate detection  
-🔸 CLI interface
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/File_organiser)
-
-</div>
-</div>
-
-</td>
 <td width="50%" valign="top">
 
 ### 🎮 Hangman Game
@@ -306,7 +283,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 <div align="center">
 
-### 🏆 Hackathon Projects
+### Hackathon Projects
 
 </div>
 
@@ -314,7 +291,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 <tr>
 <td width="50%" valign="top">
 
-### 🎯 NexVyd (Manipal Hackathon 2025)
+### NexVyd (Manipal Hackathon 2025)
 <div align="center">
 
 **Award-winning hackathon project**
@@ -338,7 +315,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 </td>
 <td width="50%" valign="top">
 
-### 🇮🇳 Smart India Hackathon
+### Smart India Hackathon
 <div align="center">
 
 **National-level hackathon submission**
@@ -371,7 +348,7 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
   <img width="49%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Gpar377&theme=2077" alt="GitHub Stats" />
@@ -385,17 +362,8 @@ console.log("Thanks for visiting! Let's build something amazing 🚀");
 
 ---
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-  
-[![trophy](https://github-profile-trophy.vercel.app/?username=Gpar377&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7)](https://github.com/Gpar377)
-
-</div>
-
----
-
-## 🎯 Current Focus
+## Current Focus
 
 <div align="center">
 
@@ -422,15 +390,7 @@ mindmap
 
 </div>
 
-**🚀 Currently Working On:**
-- 🤖 Advanced AI chatbot with retrieval-augmented generation
-- 📊 Real-time data visualization dashboards
-- 🏭 Enterprise-scale logistics platform
-- 🧠 Medical AI for disease prediction
-
----
-
-## 🌱 Skills Progress
+## Skills Progress
 
 <div align="center">
 
@@ -448,7 +408,7 @@ mindmap
 
 ---
 
-## 💡 Random Dev Wisdom
+##Random Dev Wisdom
 
 <div align="center">
 
@@ -458,13 +418,13 @@ mindmap
 
 ---
 
-## 🤝 Let's Build Something Amazing Together!
+## Let's Build Something Amazing Together!
 
 <div align="center">
 
 I'm passionate about creating AI-powered applications that make a real-world impact. Whether it's building intelligent systems, contributing to open source, or collaborating on innovative projects, I'm always excited to connect with fellow developers and creators!
 
-### 📫 Get In Touch
+### Get In Touch
 
 <p>
   <a href="https://www.gopaparthiv.in" target="_blank">
@@ -481,26 +441,26 @@ I'm passionate about creating AI-powered applications that make a real-world imp
   </a>
 </p>
 
-### 💼 Open For
+### Open For
 
-✨ **Collaborations** on AI/ML projects  
-🚀 **Full-Stack Development** opportunities  
-💡 **Open Source** contributions  
-🎓 **Research** projects in AI/ML  
-💼 **Internships** and full-time roles  
-🏆 **Hackathons** and coding competitions
+**Collaborations** on AI/ML projects  
+**Full-Stack Development** opportunities  
+**Open Source** contributions  
+**Research** projects in AI/ML  
+**Internships** and full-time roles  
+**Hackathons** and coding competitions
 
 <br>
 
-### 📈 GitHub Activity
+### GitHub Activity
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 
 <br>
 
-**⭐️ If you find my projects interesting, consider giving them a star!**
+**If you find my projects interesting, consider giving them a star!**
 
-**🔔 Follow me for updates on new projects and contributions**
+**Follow me for updates on new projects and contributions**
 
 </div>
 
@@ -508,7 +468,7 @@ I'm passionate about creating AI-powered applications that make a real-world imp
 
 <div align="center">
 
-### 💭 Philosophy
+### Philosophy
 
 *"The best way to predict the future is to invent it."* – Alan Kay
 
@@ -518,348 +478,11 @@ I'm passionate about creating AI-powered applications that make a real-world imp
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-**Made with ❤️, ☕, and countless commits by Gopa Parthiv**
 
-**© 2025 | Building intelligent systems, one line of code at a time 🚀**
 
-<sub>⚡ Powered by AI | 🌟 Built with passion | 🎯 Focused on innovation</sub>
+**© 2025 | Building intelligent systems, one line of code at a time **
 
-</div>=white)
-![ML](https://img.shields.io/badge/-Machine_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Healthcare](https://img.shields.io/badge/-Healthcare_AI-00D4AA?style=flat-square&logo=health&logoColor=white)
-
-🔸 Multi-modal data fusion  
-🔸 Deep learning classification  
-🔸 Medical AI research  
-🔸 High accuracy prediction
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/eeg-genomics-ad-classification)
+<sub> Built with passion | Focused on innovation</sub>
 
 </div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚖️ Property Law AI
-<div align="center">
-
-**AI assistant for legal document analysis**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NLP](https://img.shields.io/badge/-NLP-E10098?style=flat-square&logo=natural-language&logoColor=white)
-![LegalTech](https://img.shields.io/badge/-LegalTech-1572B6?style=flat-square&logo=law&logoColor=white)
-
-🔸 Document parsing & analysis  
-🔸 Natural language processing  
-🔸 Legal clause extraction  
-🔸 Automated compliance checks
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Property-Law-AI)
-
-</div>
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 📈 Stock Price Predictor
-<div align="center">
-
-**LSTM-based stock market prediction**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Finance](https://img.shields.io/badge/-FinTech-FFD700?style=flat-square&logo=bitcoin&logoColor=black)
-
-🔸 Time-series forecasting  
-🔸 LSTM neural networks  
-🔸 Real-time data processing  
-🔸 Interactive visualizations
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/stock_price_predictor)
-
-</div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 Sentiment Analysis
-<div align="center">
-
-**NLP-based emotion detection system**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NLP](https://img.shields.io/badge/-NLP-E10098?style=flat-square&logo=natural-language&logoColor=white)
-![ML](https://img.shields.io/badge/-ML-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-🔸 Text classification  
-🔸 Emotion detection  
-🔸 Multi-class sentiment  
-🔸 Real-time analysis
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Sentiment_analysis)
-
-</div>
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🖼️ CNN Image Classifier
-<div align="center">
-
-**Deep learning image classification**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![CV](https://img.shields.io/badge/-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-🔸 Convolutional neural networks  
-🔸 Transfer learning  
-🔸 Data augmentation  
-🔸 High accuracy models
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/CNN_Image_Classifier)
-
-</div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 🖐️ Hand Gesture Recognition
-<div align="center">
-
-**Real-time gesture detection system**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![DL](https://img.shields.io/badge/-Deep_Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-
-🔸 Real-time hand tracking  
-🔸 Gesture classification  
-🔸 95%+ accuracy  
-🔸 Webcam integration
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Hand-Gesture-Recognition-Form-Kaggel)
-
-</div>
-</div>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### 💻 Full-Stack Applications
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🏭 Steel Logistics Platform
-<div align="center">
-
-**Enterprise logistics management system**
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-
-🔸 Inventory management  
-🔸 Real-time tracking  
-🔸 Analytics dashboard  
-🔸 RESTful API
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Steel_logistics)
-
-</div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 Read.apt
-<div align="center">
-
-**Smart reading & learning platform**
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![AI](https://img.shields.io/badge/-AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
-
-🔸 Personalized learning paths  
-🔸 AI-powered recommendations  
-🔸 Progress tracking  
-🔸 Modern UI/UX
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Read_apt)
-
-</div>
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💰 NeuroFinance AI
-<div align="center">
-
-**AI-powered financial analytics**
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![AI](https://img.shields.io/badge/-AI-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Finance](https://img.shields.io/badge/-Finance-00D4AA?style=flat-square&logo=stripe&logoColor=white)
-
-🔸 Market analysis  
-🔸 Portfolio optimization  
-🔸 Risk assessment  
-🔸 Predictive analytics
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/NeuroFinance-AI)
-
-</div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 👤 Digital Twin You
-<div align="center">
-
-**Personal AI digital twin**
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![AI](https://img.shields.io/badge/-AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![3D](https://img.shields.io/badge/-3D-5C3EE8?style=flat-square&logo=three.js&logoColor=white)
-
-🔸 Personalized AI assistant  
-🔸 Behavior modeling  
-🔸 3D avatar generation  
-🔸 Voice synthesis
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Digital_Twin_You)
-
-</div>
-</div>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 💬 Real-Time Chat App
-<div align="center">
-
-**WebSocket-based messaging platform**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![WebSocket](https://img.shields.io/badge/-WebSocket-010101?style=flat-square&logo=socket.io&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white)
-
-🔸 Real-time messaging  
-🔸 Group chat support  
-🔸 File sharing  
-🔸 End-to-end encryption
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/realtime_chat_app)
-
-</div>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### ⚡ Smart Multimeter Simulation
-<div align="center">
-
-**IoT device simulation platform**
-
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![IoT](https://img.shields.io/badge/-IoT-00979D?style=flat-square&logo=iot&logoColor=white)
-
-🔸 Real-time sensor data  
-🔸 Interactive visualization  
-🔸 Data logging  
-🔸 Hardware simulation
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/Smart_Multimeter_Simulation)
-
-</div>
-</div>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### 🛠️ Developer Tools
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="100%" valign="top">
-
-### 🔍 Code Review System
-<div align="center">
-
-**Automated code quality analyzer**
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AI](https://img.shields.io/badge/-AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![DevOps](https://img.shields.io/badge/-DevOps-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-🔸 Static code analysis  
-🔸 AI-powered suggestions  
-🔸 Best practice checks  
-🔸 CI/CD integration
-
-<div align="center">
-
-[![View Project](https://img.shields.io/badge/View_Code-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gpar377/code_review_system)
-
-</div>
-</div>
-
 </td>
