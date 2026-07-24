@@ -56,7 +56,7 @@ const parthiv: FullStackAIEngineer = {
     university: "SRM Institute of Science and Technology",
     degree: "B.Tech",
     specialization: "Computer Science (AI & ML)",
-    graduation: 2026
+    graduation: 2028
   },
   location: "Chennai, India",
   passions: [
