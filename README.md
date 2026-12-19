@@ -91,8 +91,8 @@
 </picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gpar377&show_icons=true&rank_icon=github&bg_color=0D121A&title_color=E8EDF3&text_color=A3AEBB&icon_color=22D3EE&border_color=1E2633&border_radius=18" height="175" alt="GitHub stats">
-  <img src="https://streak-stats.demolab.com/?user=Gpar377&background=0D121A&border=1E2633&stroke=1E2633&ring=A78BFA&fire=F472B6&currStreakNum=E8EDF3&sideNums=E8EDF3&currStreakLabel=A78BFA&sideLabels=A3AEBB&dates=6B7785&border_radius=18" height="175" alt="Contribution streak">
+  <img src="https://github-readme-stats.vercel.app/api?username=Gpar377&show_icons=true&rank_icon=github&bg_color=0D121A&title_color=E8EDF3&text_color=A3AEBB&icon_color=22D3EE&border_color=1E2633&border_radius=18" width="49%" alt="GitHub stats">
+  <img src="https://streak-stats.demolab.com/?user=Gpar377&background=0D121A&border=1E2633&stroke=1E2633&ring=A78BFA&fire=F472B6&currStreakNum=E8EDF3&sideNums=E8EDF3&currStreakLabel=A78BFA&sideLabels=A3AEBB&dates=6B7785&border_radius=18" width="49%" alt="Contribution streak">
 </p>
 
 <picture>
