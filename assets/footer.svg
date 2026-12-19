@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thanks for scrolling"><title>Thanks for scrolling</title><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,'SF Mono','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace}</style>
+<defs>
+  <clipPath id="f"><rect width="1200" height="120" rx="20"/></clipPath>
+  <radialGradient id="a"><stop offset="0" stop-color="#22D3EE" stop-opacity=".22"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <radialGradient id="b"><stop offset="0" stop-color="#F472B6" stop-opacity=".18"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+</defs>
+<g clip-path="url(#f)">
+  <rect width="1200" height="120" fill="#0A0E14"/>
+  <ellipse cx="200" cy="120" rx="400" ry="140" fill="url(#a)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;80 0;0 0" dur="14s" repeatCount="indefinite"/></ellipse>
+  <ellipse cx="1000" cy="0" rx="400" ry="140" fill="url(#b)">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-80 0;0 0" dur="16s" repeatCount="indefinite"/></ellipse>
+  <rect x="0" y="0" width="1200" height="3" fill="url(#bar)"/>
+  <text x="252.0" y="70" class="m" font-size="20" fill="#6B7785" textLength="696.0" lengthAdjust="spacing" >// thanks for scrolling. now go build something checkable.</text>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="118.5" rx="20" fill="none" stroke="#1E2633" stroke-width="1.5"/>
+</svg>
